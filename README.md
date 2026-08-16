@@ -2,7 +2,7 @@
 
 <img src="./lakaizerdev_banner.gif" width="100%">
 
-# Hey, I am Marc 👋
+# Hey, I am Marc.
 
 I like to code and things.
 
